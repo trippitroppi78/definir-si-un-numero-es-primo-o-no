@@ -1,0 +1,40 @@
+	
+	Proceso NumeroPrimo
+		
+		// Declarar las variables que se van a utilizar
+		Definir num, i, contador Como Entero
+		
+		// Solicitar al usuario que ingrese un número
+		Escribir "Ingrese un numero entero:"
+		Leer num
+		
+		// Inicializar el contador de divisores en 0
+		contador <- 0
+		
+		// Recorrer todos los números desde 1 hasta el número ingresado
+		Para i <- 1 Hasta num Hacer
+			
+			// Verificar si i es divisor exacto del número
+			Si num MOD i = 0 Entonces
+				
+				// Si es divisor, aumentar el contador en 1
+				contador <- contador + 1
+				
+			FinSi
+			
+		FinPara
+		
+		// Un número primo tiene exactamente 2 divisores
+		Si contador = 2 Entonces
+			
+			// Mostrar mensaje si el número es primo
+			Escribir "El numero es primo"
+			
+		Sino
+			
+			// Mostrar mensaje si el número no es primo
+			Escribir "El numero no es primo"
+			
+		FinSi
+		
+FinProceso
